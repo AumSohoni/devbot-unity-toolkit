@@ -1,0 +1,19 @@
+{
+  "name": "com.aumsohoni.devtoolkit",
+  "version": "0.1.0",
+  "displayName": "Dev Toolkit",
+  "description": "Small, genuinely useful Unity editor and runtime utilities.",
+  "unity": "6000.0",
+  "author": {
+    "name": "Aum Sohoni"
+  },
+  "keywords": [
+    "utility",
+    "tooling",
+    "editor"
+  ],
+  "license": "MIT",
+  "documentationUrl": "https://github.com/AumSohoni/devbot-unity-toolkit#readme",
+  "changelogUrl": "https://github.com/AumSohoni/devbot-unity-toolkit/blob/main/CHANGELOG.md",
+  "samples": []
+}
