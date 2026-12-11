@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- `Easing` static class with standard Penner easing functions (linear, quad/cubic/sine/expo in/out/in-out, back-out, elastic-out, bounce-out) with clamped `[0,1]` input and exact endpoints.
+
 ## [0.1.0] - 2026-12-11
 
 ### Added
